@@ -6,35 +6,55 @@ body{
 }
 
 #top{
-    margin-top: 0;
-    height: 65px;
+    position: relative;
+    height: 55px;
+    width: 100%;
     background-color: darkcyan;
-    padding: 16px;
+
 }
 header h1{
     margin-top: 0;
+    position: absolute;
+    top: 6px;
 }
-header p{
-    /* vertical-align: bottom; */
-    padding-bottom: 25px;
+
+span{
+    position: absolute;
+    top: 20px;
+    right: 20px;
 }
+
 img{
-    width: 40vw;
-    height: 20vw;
+    /* position: relative; */
+    /* top: 92px; */
+    width: 100vw;
+    height: 400px;
 }
 
 #wrapper{
+    position: sticky;
+    top: 50px;
     width: 500px;
     height: 300px;
     background-color: aquamarine;
 }
 #boxone{
+    position: absolute;
+    top: -50px;
+    left: 55%;
     height: 150px;
     width: 150px;
     background-color: blueviolet;
 }
 #boxtwo{
+    position: absolute;
+    top: 20%;
+    right: 5%;
     width: 100px;
     height: 100px;
     background-color: cadetblue;
 }
+#floatin{
+    height: 100vh;
+}
+
